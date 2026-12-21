@@ -5,7 +5,7 @@ from kalkulators import saskaitit
 
 class TestSaskaitit(unittest.TestCase):
     def test_pozitivi_skaitli(self):
-        self.assertEqual(saskaitit(2, 3), 6)
+        self.assertEqual(saskaitit(2, 3), 5)
 
     def test_negativs_skaitlis(self):
         self.assertEqual(saskaitit(-4, 1), -3)
