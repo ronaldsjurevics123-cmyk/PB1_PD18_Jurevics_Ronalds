@@ -1,0 +1,21 @@
+name: Testi
+
+on: [push]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ieladet repozitorija kodu
+        uses: actions/checkout@v7
+
+      - name: Iestatit Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Palaist testus
+        run: python -m unittest discover
